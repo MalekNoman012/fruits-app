@@ -1,0 +1,21 @@
+ body {
+            background: #f5f5f5 ;
+        }
+.card {
+            margin: 20px ;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            background: #fff;
+}
+h1 {
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+.btn {
+            margin-right: 8px;
+        }
+
+#card{
+    display: flex !important; 
+}
